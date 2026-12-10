@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Copa y Liga FEMBISOL</title>
+<link rel="icon" href="img/logo-fembisol-simbolo.svg" type="image/svg+xml">
+<meta name="description" content="Inscripciones a la Copa y Liga FEMBISOL 2027 y a las escuelas de formación del Club Deportivo FEMBISOL en Soledad, Atlántico. Vamos a luchar por Soledad.">
+<link rel="canonical" href="https://fembisol.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fembisol.com/">
+<meta property="og:title" content="Copa y Liga FEMBISOL 2027">
+<meta property="og:description" content="Inscribe a tu barrio por $500.000 y juega por $8.500.000 en premios. Escuelas de formación: $30.000 al mes.">
+<meta property="og:image" content="https://fembisol.com/img/logo-fembisol-fondo-blanco.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a neighbourhood football club calling Soledad's barrios to play, warm and proud
+   IDEA the match-day poster and the club's own green kit: pitch stripes, chalk lines, a podium of prize money
+   PICTURE prize podium standing on a striped pitch; below, a route from the barrio school to the Primera C
+   COLOUR FEMBISOL green #1f8a3b dominant, white support, sun yellow #ffd21f accent; night pitch #0b2a17
+   TYPE Barlow Condensed 800 (scoreboard lettering) + Barlow
+   LAYOUT title and CTAs across the top of the pitch, podium full width beneath; one-column forms; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1510);--ink:light-dark(#10231a,#e8f1ea);--mute:light-dark(#4b5f53,#a9bcae);--line:light-dark(#d8e4dc,#24372b);--panel:light-dark(#f3f8f4,#13221a);--g:#1f8a3b;--gd:light-dark(#156b2c,#0b2a17);--y:#ffd21f;--yink:#2a2300}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,48px)}h3{font-size:24px}
+p{margin:.5em 0;max-width:68ch}a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:18px;color:var(--mute)}
+.nav{position:sticky;top:0;z-index:5;background:light-dark(#ffffff,#0b2a17);color:var(--ink);border-bottom:4px solid var(--g);display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:10px max(5vw,16px)}
+.brand{display:flex;align-items:center;text-decoration:none}
+.brand img{display:block;height:auto;width:clamp(220px,26vw,290px)}
+.lg-w{display:none!important}
+:root[data-theme=dark] .lg-c{display:none!important}:root[data-theme=dark] .lg-w{display:block!important}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .lg-c{display:none!important}:root:not([data-theme=light]) .lg-w{display:block!important}}
+.platlogo{display:block;width:min(340px,80%);height:auto;margin:0 auto 18px}
+.footcard{display:inline-flex;align-items:center;gap:22px;background:#fff;border-radius:16px;padding:16px 26px;margin-bottom:26px;max-width:100%}
+.footlogo{display:block;width:min(420px,58vw);height:auto;min-width:0}
+.footcrest{display:block;width:clamp(56px,9vw,84px);height:auto;flex:none}
+.nav nav{display:flex;flex-wrap:wrap;gap:2px 16px;margin-left:auto}
+.nav nav a{text-decoration:none;font-weight:500;padding:8px 0;opacity:.92}.nav nav a:hover{opacity:1;text-decoration:underline}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 20px;border-radius:999px;border:2px solid transparent;font:700 17px Barlow,sans-serif;text-decoration:none;cursor:pointer}
+.btn.y{background:var(--y);color:var(--yink)}.btn.y:hover{background:#ffe066}
+.btn.o{border-color:currentColor;background:transparent;color:inherit}
+.btn.g{background:var(--g);color:#fff}.btn.g:hover{background:#18752f}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.tabs label:focus-within{outline:3px solid var(--y);outline-offset:2px}
+/* hero pitch */
+.hero{position:relative;color:#fff;background:repeating-linear-gradient(90deg,#1f8a3b 0 9%,#1b7d35 9% 18%);overflow:hidden}
+:root[data-theme=dark] .hero{background:repeating-linear-gradient(90deg,#14612a 0 9%,#115624 9% 18%)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .hero{background:repeating-linear-gradient(90deg,#14612a 0 9%,#115624 9% 18%)}}
+.chalk{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .wrap{position:relative}
+.hero h1{font-size:clamp(46px,8vw,92px);max-width:12ch}
+.crest{float:right;width:clamp(96px,15vw,180px);height:auto;margin:0 0 12px 16px;filter:drop-shadow(0 8px 0 rgba(0,0,0,.18))}
+.kits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.kit{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center}
+.kit svg{width:min(150px,100%);height:auto;display:block;margin:0 auto 8px}
+.kit h3{font-size:22px}.kit p{font-size:15px;color:var(--mute);margin:.3em auto}
+@media(max-width:700px){.kits{grid-template-columns:minmax(0,1fr)}.kit{display:grid;grid-template-columns:110px minmax(0,1fr);gap:0 14px;text-align:left;align-items:center}.kit svg{grid-row:span 2;margin:0}}
+.hero .tag{font:800 clamp(24px,3.4vw,34px) "Barlow Condensed",sans-serif;color:var(--y);margin:.2em 0 .5em}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin:4px 0 22px;font-size:17px}
+.facts b{font-size:22px;white-space:nowrap}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.podium{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:end;gap:clamp(6px,1.6vw,18px);margin-top:clamp(28px,4vw,44px);height:clamp(250px,30vw,330px)}
+.step{display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+.step .amt{font:800 clamp(20px,3.2vw,38px) "Barlow Condensed",sans-serif;white-space:nowrap;text-align:center;margin-bottom:6px}
+.step .blk{border-radius:10px 10px 0 0;background:linear-gradient(#ffffff,#e4efe7);color:#0f3d1e;text-align:center;padding-top:10px;font:800 clamp(30px,5vw,58px) "Barlow Condensed",sans-serif;box-shadow:inset -10px 0 0 rgba(0,0,0,.06)}
+.step.p1 .blk{background:linear-gradient(#ffe25a,#f4c400);color:var(--yink)}
+.step .lbl{font-size:14px;text-align:center;padding:6px 2px 10px;background:rgba(0,0,0,.18)}
+.ribbon{background:var(--y);color:var(--yink);padding:12px max(5vw,16px);font-weight:700;text-align:center}
+/* sections */
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,56px);margin-top:24px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{color:var(--g)}
+ol.steps{margin:12px 0 0;padding-left:1.3em}ol.steps li{margin:.45em 0}
+.table{overflow-x:auto;margin-top:20px;border:1px solid var(--line);border-radius:12px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--mute);font-weight:600;background:var(--panel)}
+tr:last-child td{border-bottom:0}
+td.y{white-space:nowrap;font-weight:700}
+.chip{display:inline-block;padding:2px 9px;border-radius:999px;background:color-mix(in srgb,var(--g) 14%,transparent);color:var(--g);font-size:14px;font-weight:600;margin:2px 4px 2px 0;white-space:nowrap}
+.dark{background:var(--gd);color:#fff}.dark .lead{color:#cfe3d5}
+.route{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:30px;position:relative}
+.route:before{content:"";position:absolute;left:8%;right:8%;top:27px;height:6px;border-radius:6px;background:repeating-linear-gradient(90deg,var(--y) 0 18px,transparent 18px 28px)}
+.stop{position:relative;padding:0 10px;text-align:center}
+.dot{width:60px;height:60px;border-radius:50%;margin:0 auto 12px;background:#fff;color:#0f3d1e;display:grid;place-items:center;font:800 26px "Barlow Condensed",sans-serif;border:5px solid var(--y)}
+.stop.us .dot{background:var(--y);color:var(--yink)}
+.stop h3{font-size:22px}.stop p{font-size:15px;color:#d6e8db;margin:.3em auto}
+.pyr{display:grid;gap:8px;margin-top:26px}
+.pyr div{background:rgba(255,255,255,.08);border-left:6px solid var(--y);padding:10px 14px;border-radius:6px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:14px;margin:26px 0}
+.stat{border-top:4px solid var(--g);padding-top:8px}
+.stat b{display:block;font:800 clamp(34px,4.4vw,48px) "Barlow Condensed",sans-serif;color:var(--g);line-height:1}
+.tl{list-style:none;margin:20px 0 0;padding:0;border-left:4px solid var(--g)}
+.tl li{position:relative;padding:0 0 22px 24px}
+.tl li:before{content:"";position:absolute;left:-12px;top:4px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:4px solid var(--g)}
+.tl time{font:800 22px "Barlow Condensed",sans-serif;color:var(--g)}
+.honor td:first-child{font-weight:700}
+/* forms */
+.formwrap{max-width:760px;margin:24px auto 0}
+.tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px}
+.tabs{position:relative}.tabs input{position:absolute;opacity:0;left:0;top:0;width:1px;height:1px;min-height:0}
+.tabs label{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:999px;font-weight:700;cursor:pointer;text-align:center;padding:4px 10px}
+.tabs input:checked+label{background:var(--g);color:#fff}
+form{margin-top:18px;display:grid;gap:16px}
+fieldset{border:1px solid var(--line);border-radius:14px;padding:18px;margin:0;display:grid;gap:14px}
+legend{font:800 22px "Barlow Condensed",sans-serif;padding:0 6px}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label.f{display:grid;gap:5px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px Barlow,sans-serif;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-height:46px;width:100%}
+textarea{min-height:110px}
+.opt{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:15px}
+.opt input{width:22px;min-height:22px;margin-top:2px;flex:none;accent-color:var(--g)}
+.radios{display:flex;flex-wrap:wrap;gap:8px 18px}
+.hint{font-size:14px;color:var(--mute);font-weight:400}
+.catout{padding:12px 14px;border-radius:10px;background:color-mix(in srgb,var(--y) 30%,var(--bg));font-weight:600}
+.total{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;padding:14px 18px;border-radius:12px;background:var(--gd);color:#fff}
+.total b{font:800 32px "Barlow Condensed",sans-serif;white-space:nowrap}
+.err{color:#c0262d;font-weight:600;min-height:1.2em;margin:0}
+.done{border:2px solid var(--g);border-radius:16px;padding:22px;margin-top:18px;background:var(--panel)}
+.done pre{white-space:pre-wrap;font:14px/1.5 ui-monospace,Consolas,monospace;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;max-height:280px;overflow:auto}
+.done .ctas{margin-top:12px}
+details{margin-top:10px}summary{cursor:pointer;font-weight:600}
+footer{background:#0b2a17;color:#d6e8db}
+footer .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+footer h3{color:#fff;font-size:22px;margin-bottom:6px}
+.small{font-size:14px}
+[hidden]{display:none!important}
+@media(max-width:820px){.route{grid-template-columns:minmax(0,1fr);gap:18px}.route:before{left:28px;right:auto;top:10px;bottom:10px;width:6px;height:auto;background:repeating-linear-gradient(180deg,var(--y) 0 18px,transparent 18px 28px)}.stop{display:grid;grid-template-columns:60px minmax(0,1fr);gap:0 14px;text-align:left;padding:0}.stop .dot{margin:0;grid-row:span 2}.stop p{margin:0}}
+@media(max-width:700px){.two,.row,footer .cols{grid-template-columns:minmax(0,1fr)}.nav nav{margin-left:0}}
+@media(max-width:600px){table{font-size:14px}th,td{padding:8px 8px}.stack thead{display:none}.stack tr{display:grid;padding:10px 4px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 6px;text-align:right}.stack td::before{content:attr(data-l);font-weight:600;color:var(--mute);text-align:left}.step .lbl{font-size:13px}.nav{position:static}html{scroll-padding-top:0}}
+@media(prefers-reduced-motion:no-preference){.step .blk{transform-origin:bottom;animation:rise .9s cubic-bezier(.2,.8,.2,1) both}.step:nth-child(2) .blk{animation-delay:.12s}.step:nth-child(3) .blk{animation-delay:.24s}.step:nth-child(4) .blk{animation-delay:.36s}@keyframes rise{from{transform:scaleY(.05)}}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#inicio" aria-label="FEMBISOL, inicio">
+    <img class="lg-c" src="img/logo-fembisol.svg" alt="Fembisol, Fundación Educativa Metropolitana de Bienestar Social" width="240" height="42">
+    <img class="lg-w" src="img/logo-fembisol-blanco.svg" alt="" width="240" height="42">
+  </a>
+  <nav aria-label="Secciones">
+    <a href="#torneo">Copa y Liga</a><a href="#escuelas">Escuelas</a><a href="#ruta">Ruta del jugador</a><a href="#historia">Historia</a><a href="#inscripcion">Inscripción</a>
+  </nav>
+</header>
+
+<section class="hero band" id="inicio">
+  <svg class="chalk" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="4">
+    <rect x="30" y="30" width="1140" height="640"/><line x1="600" y1="30" x2="600" y2="670"/><circle cx="600" cy="350" r="110"/><rect x="30" y="200" width="150" height="300"/><rect x="1020" y="200" width="150" height="300"/><circle cx="600" cy="350" r="6" fill="rgba(255,255,255,.3)"/>
+  </svg>
+  <div class="wrap">
+    <img class="crest" src="img/escudo-fembisol.svg" alt="Escudo del Club Deportivo FEMBISOL" width="170" height="204">
+    <h1>Copa y Liga FEMBISOL 2027</h1>
+    <p class="tag">Vamos a luchar por Soledad</p>
+    <div class="facts">
+      <span>Inscripción <b id="hInsc">$500.000</b> por equipo</span>
+      <span>Bolsa de premios <b id="hBolsa">$8.500.000</b></span>
+      <span>Goleador: <b>moto eléctrica</b></span>
+      <span>Valla menos vencida: <b>tablet Samsung 11"</b></span>
+    </div>
+    <div class="ctas">
+      <a class="btn y" href="#inscripcion" data-go="equipo">Inscribir mi equipo</a>
+      <a class="btn o" href="#inscripcion" data-go="escuela">Matricular en las escuelas</a>
+    </div>
+    <div class="podium" id="podium" role="img" aria-label="Premios: campeón 5 millones, subcampeón 2 millones, tercer lugar 1 millón, cuarto lugar 500 mil pesos"></div>
+  </div>
+</section>
+<div class="ribbon">Escuelas de formación FEMBISOL: bienestar para todos. Mensualidad $30.000, de 5 a 20 años.</div>
+
+<section class="band" id="torneo"><div class="wrap">
+  <h2>El torneo de los barrios</h2>
+  <p class="lead">Cada barrio arma su equipo, paga una sola inscripción de $500.000 y juega la Liga y la Copa FEMBISOL. Dirección deportiva: Fernando de la Hoz. Gestión social: Carlos Alberto Ortiz.</p>
+  <div class="two">
+    <div class="card">
+      <h3>Cómo se juega</h3>
+      <p><b>Liga FEMBISOL:</b> fase de grupos por zonas de Soledad. Todos contra todos dentro de cada grupo, y los mejores de cada grupo clasifican.</p>
+      <p><b>Copa FEMBISOL:</b> llaves de eliminación directa desde octavos de final hasta la gran final, igual que en el Mundial Interbarrios.</p>
+      <p><b>Ramas:</b> masculina (fútbol 11) y femenina (fútbol 9).</p>
+      <p class="hint">Este es el formato propuesto. El reglamento oficial, con fechas y canchas, se publica al cerrar las inscripciones.</p>
+    </div>
+    <div class="card">
+      <h3>Cómo inscribir tu equipo</h3>
+      <ol class="steps">
+        <li>Llena el formulario de esta página con los datos del equipo y del delegado.</li>
+        <li>Paga una sola inscripción de <b>$500.000</b>, que vale para la Liga y la Copa. Puedes pagar en línea con Wompi o en la sede.</li>
+        <li>Envía la inscripción por WhatsApp y entrega la planilla de jugadores con su documento de identidad.</li>
+        <li>Asiste con tu barra al sorteo de grupos.</li>
+      </ol>
+      <p class="hint">Un cupo queda asegurado cuando se confirma el pago.</p>
+    </div>
+  </div>
+  <div class="table"><table class="stack">
+    <thead><tr><th>Puesto</th><th>Premio</th><th>Además</th></tr></thead>
+    <tbody id="premios"></tbody>
+  </table></div>
+</div></section>
+
+<section class="band" id="escuelas" style="background:var(--panel)"><div class="wrap">
+  <h2>Escuelas de formación: bienestar para todos</h2>
+  <p class="lead">Fútbol formativo para niños, niñas y jóvenes de 5 a 20 años, dirigido por Fernando de la Hoz. Mensualidad de <b>$30.000</b>. Las categorías van por año de nacimiento, igual que en la Liga.</p>
+  <div class="table"><table class="stack">
+    <thead><tr><th>Categoría</th><th>Nacidos en</th><th>Edad en 2027</th><th>Dónde compite</th></tr></thead>
+    <tbody id="cats"></tbody>
+  </table></div>
+  <h3 style="margin-top:32px">Uniformes del Club Deportivo FEMBISOL</h3>
+  <div class="kits" id="kits"></div>
+  <p class="hint">En la liga municipal cada año de nacimiento es su propia categoría. Cada temporada sale la categoría más grande y entra una nueva: en 2027 sale la 2006, y en 2028 sale la 2007. Si el niño es menor de 5 años, la escuela decide si lo recibe.</p>
+</div></section>
+
+<section class="band dark" id="ruta"><div class="wrap">
+  <h2>Del barrio a la Primera C</h2>
+  <p class="lead">El club tiene reconocimiento deportivo de la Secretaría de Deporte de Soledad<span id="resol"></span>. Así avanza un jugador formado en FEMBISOL dentro del fútbol colombiano.</p>
+  <div class="route">
+    <div class="stop us"><div class="dot">1</div><h3>Escuela FEMBISOL</h3><p>Formación por año de nacimiento, de 5 a 20 años.</p></div>
+    <div class="stop"><div class="dot">2</div><h3>Liga de Soledad</h3><p>Torneos municipales por categoría, de la 2007 a la 2022.</p></div>
+    <div class="stop"><div class="dot">3</div><h3>Liga del Atlántico</h3><p>Interclubes de Difútbol: Sub-13, Sub-15, Sub-17 y Sub-20.</p></div>
+    <div class="stop"><div class="dot">4</div><h3>Primera C</h3><p>Edad libre. Fase local, después regional y por último nacional.</p></div>
+    <div class="stop"><div class="dot">5</div><h3>Profesional</h3><p>Los clubes de la Dimayor buscan talento en estos torneos.</p></div>
+  </div>
+  <div class="two">
+    <div>
+      <h3 style="color:var(--y)">Cómo está organizado el fútbol en Colombia</h3>
+      <div class="pyr">
+        <div><b>Federación Colombiana de Fútbol (FCF):</b> la cabeza de todo el fútbol del país.</div>
+        <div><b>Dimayor:</b> fútbol profesional (Primera A y Primera B).</div>
+        <div><b>Difútbol:</b> fútbol aficionado. Organiza la Primera C y los torneos nacionales por edades.</div>
+        <div><b>Liga de Fútbol del Atlántico:</b> afilia a los clubes del departamento y avala sus planillas ante Difútbol.</div>
+        <div><b>Clubes con reconocimiento deportivo</b>, como FEMBISOL, que forman y compiten.</div>
+      </div>
+    </div>
+    <div>
+      <h3 style="color:var(--y)">Lo que pide cada nivel</h3>
+      <p><b>Club:</b> reconocimiento deportivo del municipio, vigente por 5 años con revisión anual (Resolución 1286 de 2024 del Ministerio del Deporte) y mínimo 10 deportistas.</p>
+      <p><b>Liga del Atlántico:</b> afiliación del club con copia del reconocimiento vigente.</p>
+      <p><b>Primera C:</b> afiliación a la liga, jugadores inscritos en el sistema COMET y dos canchas avaladas, con camerinos y capacidad para 1.000 espectadores.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="historia"><div class="wrap">
+  <h2>Nuestra historia en las canchas de Soledad</h2>
+  <p class="lead">Desde 2022, FEMBISOL organiza el torneo interbarrial más grande de Soledad. Con FEMBISOL, el balón está de tu lado.</p>
+  <div class="stats">
+    <div class="stat"><b>270+</b>partidos en la primera Liga FEMBISOL</div>
+    <div class="stat"><b>80</b>equipos en el Mundial Interbarrios</div>
+    <div class="stat"><b>200+</b>equipos preinscritos en 2023</div>
+    <div class="stat"><b>7</b>disciplinas en el Club Deportivo</div>
+  </div>
+  <div class="two">
+    <ol class="tl" id="tl"></ol>
+    <div>
+      <h3>Cuadro de honor</h3>
+      <div class="table"><table class="honor stack">
+        <thead><tr><th>Torneo</th><th>Campeón</th><th>Subcampeón</th></tr></thead>
+        <tbody>
+          <tr><td>Liga FEMBISOL 2022</td><td>Terranova</td><td>Don Bosco IV</td></tr>
+          <tr><td>Mundial Interbarrios “Bienestar para Todos”</td><td>Villa Katanga II</td><td>Villa del Rey</td></tr>
+        </tbody>
+      </table></div>
+      <p class="small">Mundial Interbarrios: tercer puesto Ferrocarril y cuarto San Antonio. Goleador: Jesús Contreras. Arquero menos vencido: Yamit Escorcia. Goleador de la Liga 2022: Brailer Ditta.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="inscripcion" style="background:var(--panel)"><div class="wrap">
+  <h2>Inscripción</h2>
+  <p class="lead">Llena el formulario y la página arma tu mensaje de inscripción con el valor que debes pagar.</p>
+  <div class="formwrap">
+    <img class="platlogo lg-c" src="img/logo-fembisol.svg" alt="Fembisol" width="340" height="59">
+    <img class="platlogo lg-w" src="img/logo-fembisol-blanco.svg" alt="" width="340" height="59">
+    <div class="tabs" role="radiogroup" aria-label="Tipo de inscripción">
+      <input type="radio" name="tipo" id="tEq" value="equipo" checked><label for="tEq">Equipo: Copa y Liga</label>
+      <input type="radio" name="tipo" id="tEs" value="escuela"><label for="tEs">Escuela de formación</label>
+    </div>
+
+    <form id="fEq" novalidate>
+      <fieldset><legend>Equipo</legend>
+        <label class="f">Nombre del equipo<input id="eq_nombre" required maxlength="60" autocomplete="off"></label>
+        <div class="row">
+          <label class="f">Barrio que representa<input id="eq_barrio" required list="barrios" maxlength="60"></label>
+          <label class="f">Rama<select id="eq_rama"><option>Masculina (fútbol 11)</option><option>Femenina (fútbol 9)</option></select></label>
+        </div>
+        <p class="hint">Una sola inscripción: el equipo juega la Liga FEMBISOL y la Copa FEMBISOL.</p>
+        <label class="f">Número de jugadores<input id="eq_jug" type="number" min="11" max="30" value="18" inputmode="numeric"><span class="hint">Entre 11 y 30. La planilla con nombres y documentos se entrega después.</span></label>
+      </fieldset>
+      <fieldset><legend>Delegado del equipo</legend>
+        <label class="f">Nombre completo<input id="eq_del" required maxlength="80" autocomplete="name"></label>
+        <div class="row">
+          <label class="f">Cédula<input id="eq_cc" required inputmode="numeric" maxlength="12"></label>
+          <label class="f">Celular / WhatsApp<input id="eq_tel" required type="tel" inputmode="tel" maxlength="15" autocomplete="tel"></label>
+        </div>
+        <label class="opt"><input type="checkbox" id="eq_ok" required>Autorizo a FEMBISOL a tratar estos datos para la inscripción y la comunicación del torneo, según la política de datos de esta página. Acepto el reglamento del torneo.</label>
+      </fieldset>
+      <div class="total"><span>Total inscripción</span><b id="eqTotal">$500.000</b></div>
+      <p class="err" id="eqErr" role="alert"></p>
+      <button class="btn g" type="submit">Inscribir equipo</button>
+    </form>
+
+    <form id="fEs" novalidate hidden>
+      <fieldset><legend>Deportista</legend>
+        <label class="f">Nombre completo<input id="es_nombre" required maxlength="80"></label>
+        <div class="row">
+          <label class="f">Fecha de nacimiento<input id="es_nac" type="date" required min="2005-01-01" max="2024-12-31"></label>
+          <label class="f">Documento (RC o TI)<input id="es_doc" required inputmode="numeric" maxlength="12"></label>
+        </div>
+        <p class="catout" id="catOut">Escribe la fecha de nacimiento y te mostramos la categoría.</p>
+        <div class="row">
+          <label class="f">Barrio<input id="es_barrio" required list="barrios" maxlength="60"></label>
+          <label class="f">Colegio<input id="es_col" maxlength="80"></label>
+        </div>
+        <label class="f">EPS (opcional)<input id="es_eps" maxlength="40"><span class="hint">Dato de salud: solo si quieres darlo, para atender una emergencia.</span></label>
+      </fieldset>
+      <fieldset><legend>Acudiente</legend>
+        <label class="f">Nombre del padre, madre o acudiente<input id="es_acu" required maxlength="80"></label>
+        <div class="row">
+          <label class="f">Cédula del acudiente<input id="es_cc" required inputmode="numeric" maxlength="12"></label>
+          <label class="f">Celular / WhatsApp<input id="es_tel" required type="tel" inputmode="tel" maxlength="15"></label>
+        </div>
+        <label class="opt"><input type="checkbox" id="es_ok" required>Como representante legal autorizo a FEMBISOL a tratar los datos del menor para su inscripción, su seguimiento deportivo y su registro ante la Liga, según la política de datos de esta página. Le conté al menor y está de acuerdo.</label>
+        <label class="opt"><input type="checkbox" id="es_foto">Autorizo publicar fotos y videos del menor en las redes de FEMBISOL (opcional).</label>
+      </fieldset>
+      <div class="total"><span>Primera mensualidad</span><b>$30.000</b></div>
+      <p class="err" id="esErr" role="alert"></p>
+      <button class="btn g" type="submit">Matricular en la escuela</button>
+    </form>
+
+    <div class="done" id="done" hidden tabindex="-1">
+      <h3 id="doneT">Inscripción lista</h3>
+      <p id="doneP"></p>
+      <pre id="doneMsg"></pre>
+      <div class="ctas">
+        <a class="btn g" id="wa" href="#" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+        <a class="btn y" id="pay" href="#" target="_blank" rel="noopener">Pagar con Wompi</a>
+        <button class="btn o" type="button" id="copy">Copiar datos</button>
+        <button class="btn o" type="button" id="again">Nueva inscripción</button>
+      </div>
+      <p class="hint" id="payNote"></p>
+    </div>
+
+    <details>
+      <summary>Política de tratamiento de datos</summary>
+      <p class="small">FEMBISOL es responsable de los datos que se recogen en este formulario. Los usamos solo para gestionar la inscripción, comunicarnos con el delegado o el acudiente, organizar el torneo y las escuelas, y registrar a los deportistas ante la Liga y Difútbol cuando corresponda. Los datos de menores se tratan con autorización de su representante legal y pensando en el interés superior del niño (Ley 1581 de 2012 y Decreto 1377 de 2013). Los datos de salud son opcionales. Puedes conocer, corregir o pedir que borremos tus datos escribiendo al WhatsApp 304 580 0228, al correo talentohumano@fembisol.com o en la sede: Calle 24A # 17-03, esquina, segundo piso, Soledad.</p>
+    </details>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap"><div class="footcard"><img class="footcrest" src="img/escudo-fembisol.svg" alt="Escudo Club Deportivo FEMBISOL" width="62" height="74"><img class="footlogo" src="img/logo-fembisol.svg" alt="Fembisol, Fundación Educativa Metropolitana de Bienestar Social" width="300" height="52"></div></div><div class="wrap cols">
+  <div><p class="small">Fundación Educativa Metropolitana de Bienestar Social. Club deportivo de Soledad, Atlántico, con reconocimiento de la Secretaría de Deporte de Soledad. Copa y Liga FEMBISOL: vamos a luchar por Soledad.</p></div>
+  <div><h3>Equipo</h3><p class="small">Gestor social: Carlos Alberto Ortiz<br>Director de escuelas, Copa y Liga: Fernando de la Hoz</p></div>
+  <div><h3>Contacto</h3><p class="small"><span id="sede"></span><br><span id="waTxt"></span><br><a href="https://www.facebook.com/FembisolColombia">Facebook: FembisolColombia</a></p></div>
+</div></footer>
+
+<datalist id="barrios"><option>Villa Katanga</option><option>Villa del Rey</option><option>Ferrocarril</option><option>San Antonio</option><option>Terranova</option><option>Don Bosco</option><option>Hipódromo</option><option>Villa Estadio</option><option>Los Robles</option><option>Salamanca</option><option>La María</option><option>Nueva Esperanza</option><option>Villa Adela</option><option>Pumarejo</option><option>El Oriental</option><option>Villa Carmen</option><option>Ciudad Caribe</option><option>El Porvenir</option><option>Alto de Jesús</option><option>12 de Octubre</option><option>7 de Agosto</option><option>Primero de Mayo</option><option>Victoria Vieja</option><option>Centenario</option><option>La Ilusión</option><option>Los Nísperos</option></datalist>
+
+<script>
+{
+/* ===== CONFIGURACIÓN: llena estos datos antes de publicar ===== */
+const CONFIG = {
+  whatsapp: '573045800228', // número del club con indicativo, sin + ni espacios
+  correo: 'talentohumano@fembisol.com',
+  pagoEquipo: '',      // link de pago de Wompi por $500.000 (empieza por https://checkout.wompi.co/l/)
+  pagoEscuela: '',     // link de pago de Wompi por la mensualidad de $30.000
+  sheet: '',           // URL del Apps Script que guarda las inscripciones en Google Sheets (opcional)
+  resolucion: '',      // número y fecha de la resolución. Ej: 'No. 123 de 2025'
+  sede: 'Sede: Calle 24A # 17-03, esquina, segundo piso. Soledad, Atlántico',
+  inscripcion: 500000, mensualidad: 30000, temporada: 2027
+};
+const PREMIOS = [
+  {p:'Campeón', v:5000000, x:'Copa FEMBISOL y premio mayor'},
+  {p:'Subcampeón', v:2000000, x:'Medallas para el equipo'},
+  {p:'Tercer lugar', v:1000000, x:'Medallas para el equipo'},
+  {p:'Cuarto lugar', v:500000, x:'Reconocimiento al equipo'}
+];
+const INDIVIDUALES = [
+  {p:'Goleador del torneo', x:'Una moto eléctrica (scooter)'},
+  {p:'Valla menos vencida', x:'Una tablet Samsung Galaxy de 11 pulgadas'}
+];
+const GRUPOS = [
+  {n:'Baby fútbol', a:2019, b:2022, d:'Festivales de la Liga de Soledad'},
+  {n:'Pre-infantil', a:2016, b:2018, d:'Liga de Soledad'},
+  {n:'Infantil Sub-13', a:2014, b:2015, d:'Liga de Soledad · Liga del Atlántico'},
+  {n:'Prejuvenil Sub-15', a:2012, b:2013, d:'Liga de Soledad · Liga del Atlántico'},
+  {n:'Juvenil Sub-17', a:2010, b:2011, d:'Liga de Soledad · Liga del Atlántico'},
+  {n:'Sub-20', a:2007, b:2009, d:'Liga de Soledad · Liga del Atlántico (Difútbol admite hasta 5 nacidos en 2007)'}
+];
+const HISTORIA = [
+  ['2022','Nace la Liga FEMBISOL','Más de 270 partidos entre barrios. La final terminó 0 a 0 y Terranova le ganó por penales a Don Bosco IV para convertirse en el primer campeón.'],
+  ['Nov. 2022','Mundial Interbarrios “Bienestar para Todos”','80 equipos, inauguración en el polideportivo del Hipódromo y una canción oficial, “Fiesta Fembisol”, grabada con grupos folclóricos de Soledad.'],
+  ['2023','Final con el Pibe Valderrama','Villa Katanga II venció a Villa del Rey por penales en la cancha del Hipódromo, con Carlos “el Pibe” Valderrama como invitado de honor.'],
+  ['2023','De Liga a Club Deportivo FEMBISOL','Siete disciplinas: fútbol, futsal, voleibol, baloncesto, tenis, béisbol y rugby. El 20 de mayo arrancó la primera escuela, en Los Nísperos, con más de 300 inscritos. El club prepara sus categorías Sub-20 y Sub-23 para competir en el departamento.'],
+  ['Oct. 2023','Liga Deportiva FEMBISOL 2023','Más de 200 equipos preinscritos para 100 cupos, rama masculina y femenina, y la Copa Carlos Ortiz para el campeón. Ese mismo mes, el club recogió mercados para más de 100 familias afectadas por las inundaciones.'],
+  ['2027','Vuelven la Copa y la Liga','Inscripción por equipo, $8.500.000 en premios y escuelas de formación abiertas a todos los barrios. Vamos a luchar por Soledad.']
+];
+
+const KITS = [
+  {n:'Principal', d:'Camiseta azul con figuras verdes. Pantaloneta azul con vivo verde.', c:'#1d2f7a', p:'#46d36b', s:'#1d2f7a', t:'#46d36b'},
+  {n:'Alterno', d:'Camiseta negra con figuras grises y vivos blancos.', c:'#17181c', p:'#4a4d55', s:'#17181c', t:'#ffffff'},
+  {n:'Arquero', d:'Verde biche con puntos amarillos.', c:'#57d22c', p:'#d8f03a', s:'#1a1a1a', t:'#d8f03a'}
+];
+const kitSvg = k => `<svg viewBox="0 0 160 170" aria-hidden="true"><path d="M52 10 L30 18 L6 46 L26 66 L40 54 L40 120 L120 120 L120 54 L134 66 L154 46 L130 18 L108 10 Q80 28 52 10Z" fill="${k.c}"/><path d="M40 70 L70 50 L60 78 L95 56 L82 88 L120 64 L120 82 L88 104 L98 78 L62 100 L70 76 L40 96Z" fill="${k.p}" opacity=".85"/><path d="M52 10 Q80 28 108 10" fill="none" stroke="${k.t}" stroke-width="5"/><path d="M6 46 L26 66 M154 46 L134 66" stroke="${k.t}" stroke-width="5"/><rect x="88" y="34" width="16" height="18" rx="4" fill="#5b2a9a" stroke="#7ed321" stroke-width="2.5"/><path d="M42 124 L118 124 L122 160 L86 160 L80 140 L74 160 L38 160Z" fill="${k.s}"/><path d="M38 154 L74 154 M86 154 L122 154" stroke="${k.t}" stroke-width="5"/></svg>`;
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const cop = n => '$' + Number(n).toLocaleString('es-CO');
+const store = {get(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+/* podio: 2º, 1º, 3º, 4º */
+const alturas = [74, 54, 40, 30], orden = [1,0,2,3];
+$('podium').innerHTML = orden.map(i => { const p = PREMIOS[i], h = alturas[i];
+  return `<div class="step p${i+1}"><div class="amt">${cop(p.v)}</div><div class="blk" style="height:${h}%">${i+1}º</div><div class="lbl">${esc(p.p)}</div></div>`; }).join('');
+$('hInsc').textContent = cop(CONFIG.inscripcion);
+$('hBolsa').textContent = cop(PREMIOS.reduce((s,p)=>s+p.v,0));
+$('premios').innerHTML = PREMIOS.map(p => `<tr><td>${esc(p.p)}</td><td class="y">${cop(p.v)}</td><td>${esc(p.x)}</td></tr>`).join('')
+  + INDIVIDUALES.map(p => `<tr><td>${esc(p.p)}</td><td class="y">Premio individual</td><td>${esc(p.x)}</td></tr>`).join('');
+$('cats').innerHTML = GRUPOS.map(g => { const yrs = []; for (let y=g.b; y>=g.a; y--) yrs.push(`<span class="chip">${y}</span>`);
+  return `<tr><td><b>${esc(g.n)}</b></td><td>${yrs.join('')}</td><td class="y">${CONFIG.temporada-g.b} a ${CONFIG.temporada-g.a} años</td><td>${esc(g.d)}</td></tr>`; }).join('');
+$('tl').innerHTML = HISTORIA.map(h => `<li><time>${esc(h[0])}</time><h3>${esc(h[1])}</h3><p>${esc(h[2])}</p></li>`).join('');
+$('kits').innerHTML = KITS.map(k => `<div class="kit">${kitSvg(k)}<h3>${esc(k.n)}</h3><p>${esc(k.d)}</p></div>`).join('');
+if (CONFIG.resolucion) $('resol').textContent = ', Resolución ' + CONFIG.resolucion;
+$('sede').textContent = CONFIG.sede;
+$('waTxt').textContent = (CONFIG.whatsapp ? 'WhatsApp: ' + CONFIG.whatsapp.replace(/^57(\d{3})(\d{3})(\d{4})$/, '$1 $2 $3') : 'WhatsApp del club: pronto') + (CONFIG.correo ? ' · ' + CONFIG.correo : '');
+
+/* pestañas */
+const setTipo = t => { $('fEq').hidden = t !== 'equipo'; $('fEs').hidden = t !== 'escuela'; $('done').hidden = true; (t==='equipo'?$('tEq'):$('tEs')).checked = true; };
+document.querySelectorAll('input[name=tipo]').forEach(r => r.addEventListener('change', () => setTipo(r.value)));
+document.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', () => setTipo(a.dataset.go)));
+
+/* total del equipo */
+const torneo = () => 'Copa y Liga FEMBISOL';
+const totalEq = () => CONFIG.inscripcion;
+$('eqTotal').textContent = cop(totalEq());
+
+/* categoría por fecha */
+const categoria = iso => { if (!iso) return null; const y = Number(iso.slice(0,4));
+  const g = GRUPOS.find(g => y >= g.a && y <= g.b);
+  return g ? {y, g, txt:`Categoría ${y} · ${g.n} (${CONFIG.temporada - y} años en ${CONFIG.temporada})`} : {y, g:null, txt: y > 2022 ? `Nacido en ${y}: es menor de 5 años, la escuela evalúa si lo recibe.` : `Nacido en ${y}: ya pasó la edad de las categorías formativas. Puede jugar con un equipo en la Copa y Liga.`}; };
+$('es_nac').addEventListener('input', e => { const c = categoria(e.target.value); $('catOut').textContent = c ? c.txt : 'Escribe la fecha de nacimiento y te mostramos la categoría.'; });
+
+/* borrador */
+const ids = ['eq_nombre','eq_barrio','eq_rama','eq_jug','eq_del','eq_tel','es_nombre','es_nac','es_barrio','es_col','es_acu','es_tel'];
+const draft = store.get('fembisol-borrador') || {};
+ids.forEach(id => { if (draft[id]) $(id).value = draft[id]; $(id).addEventListener('input', () => { draft[id] = $(id).value; store.set('fembisol-borrador', draft); }); });
+if (draft.es_nac) $('catOut').textContent = (categoria(draft.es_nac)||{}).txt || $('catOut').textContent;
+
+const check = (form, errEl) => { const bad = [...form.querySelectorAll('[required]')].find(i => i.type === 'checkbox' ? !i.checked : !i.value.trim());
+  if (bad) { errEl.textContent = bad.type === 'checkbox' ? 'Falta aceptar la autorización de datos.' : 'Falta: ' + bad.closest('label').firstChild.textContent.trim() + '.'; bad.focus(); return false; }
+  errEl.textContent = ''; return true; };
+const codigo = p => 'FB-' + p + '-' + Date.now().toString(36).slice(-5).toUpperCase();
+
+let ultimo = null;
+const mostrar = (reg, msg, pago, nota) => {
+  ultimo = {reg, msg};
+  $('fEq').hidden = $('fEs').hidden = true;
+  $('doneT').textContent = 'Inscripción lista: ' + reg.codigo;
+  $('doneP').textContent = 'Para terminar, envía este mensaje al WhatsApp del club y paga ' + cop(reg.valor) + '. Guarda tu código.';
+  $('doneMsg').textContent = msg;
+  $('wa').href = 'https://wa.me/' + (CONFIG.whatsapp || '') + '?text=' + encodeURIComponent(msg);
+  $('pay').hidden = !pago; if (pago) $('pay').href = pago;
+  $('payNote').textContent = nota;
+  $('done').hidden = false; $('done').focus();
+  if (CONFIG.sheet) { try { fetch(CONFIG.sheet, {method:'POST', mode:'no-cors', headers:{'Content-Type':'text/plain'}, body: JSON.stringify(reg)}).catch(() => {}); } catch(e) {} }
+  const log = store.get('fembisol-enviadas') || []; log.push({codigo: reg.codigo, tipo: reg.tipo, fecha: reg.fecha}); store.set('fembisol-enviadas', log);
+};
+const notaPago = url => url ? 'El pago es con Wompi: tarjeta débito o crédito, PSE, Nequi o botón Bancolombia. Envía el comprobante por WhatsApp con tu código.' : 'El pago en línea estará disponible pronto. Mientras tanto, paga en la sede del club o pide el enlace de pago por WhatsApp.';
+const ahora = () => new Date().toLocaleString('es-CO');
+
+$('fEq').addEventListener('submit', e => { e.preventDefault(); if (!check(e.target, $('eqErr'))) return;
+  const reg = {tipo:'equipo', codigo: codigo('E'), fecha: ahora(), equipo: $('eq_nombre').value.trim(), barrio: $('eq_barrio').value.trim(), rama: $('eq_rama').value, torneo: torneo(), jugadores: $('eq_jug').value, delegado: $('eq_del').value.trim(), cedula: $('eq_cc').value.trim(), celular: $('eq_tel').value.trim(), valor: totalEq()};
+  const msg = `INSCRIPCIÓN ${reg.torneo.toUpperCase()} ${CONFIG.temporada}\nCódigo: ${reg.codigo}\nEquipo: ${reg.equipo}\nBarrio: ${reg.barrio}\nRama: ${reg.rama}\nJugadores: ${reg.jugadores}\nDelegado: ${reg.delegado}, C.C. ${reg.cedula}\nCelular: ${reg.celular}\nValor a pagar: ${cop(reg.valor)}\nVamos a luchar por Soledad.`;
+  mostrar(reg, msg, CONFIG.pagoEquipo, notaPago(CONFIG.pagoEquipo)); });
+
+$('fEs').addEventListener('submit', e => { e.preventDefault(); if (!check(e.target, $('esErr'))) return;
+  const c = categoria($('es_nac').value);
+  const reg = {tipo:'escuela', codigo: codigo('S'), fecha: ahora(), deportista: $('es_nombre').value.trim(), nacimiento: $('es_nac').value, documento: $('es_doc').value.trim(), categoria: c ? c.txt : '', barrio: $('es_barrio').value.trim(), colegio: $('es_col').value.trim(), eps: $('es_eps').value.trim(), acudiente: $('es_acu').value.trim(), cedula: $('es_cc').value.trim(), celular: $('es_tel').value.trim(), fotos: $('es_foto').checked ? 'Sí' : 'No', valor: CONFIG.mensualidad};
+  const msg = `MATRÍCULA ESCUELAS DE FORMACIÓN FEMBISOL\nCódigo: ${reg.codigo}\nDeportista: ${reg.deportista}\nNacimiento: ${reg.nacimiento}\n${reg.categoria}\nDocumento: ${reg.documento}\nBarrio: ${reg.barrio}${reg.colegio ? '\nColegio: ' + reg.colegio : ''}${reg.eps ? '\nEPS: ' + reg.eps : ''}\nAcudiente: ${reg.acudiente}, C.C. ${reg.cedula}\nCelular: ${reg.celular}\nAutoriza fotos: ${reg.fotos}\nMensualidad: ${cop(reg.valor)}\nBienestar para todos.`;
+  mostrar(reg, msg, CONFIG.pagoEscuela, notaPago(CONFIG.pagoEscuela)); });
+
+$('copy').addEventListener('click', async () => { if (!ultimo) return; try { await navigator.clipboard.writeText(ultimo.msg); $('copy').textContent = 'Copiado'; } catch(e) { $('copy').textContent = 'Selecciona el texto y cópialo'; } setTimeout(() => { $('copy').textContent = 'Copiar datos'; }, 2500); });
+$('again').addEventListener('click', () => { setTipo(ultimo && ultimo.reg.tipo === 'escuela' ? 'escuela' : 'equipo'); });
+}
+</script>
+</body>
+</html>
