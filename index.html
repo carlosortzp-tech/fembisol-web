@@ -364,8 +364,8 @@ footer h3{color:#fff;font-size:22px;margin-bottom:6px}
 const CONFIG = {
   whatsapp: '573045800228', // número del club con indicativo, sin + ni espacios
   correo: 'talentohumano@fembisol.com',
-  pagoEquipo: '',      // link de pago de Wompi por $500.000 (empieza por https://checkout.wompi.co/l/)
-  pagoEscuela: '',     // link de pago de Wompi por la mensualidad de $30.000
+  pagoEquipo: 'https://checkout.wompi.co/l/TBZaza',      // link de pago de Wompi por $500.000 (empieza por https://checkout.wompi.co/l/)
+  pagoEscuela: 'https://checkout.wompi.co/l/o3vjpi',     // link de pago de Wompi por la mensualidad de $30.000
   sheet: '',           // URL del Apps Script que guarda las inscripciones en Google Sheets (opcional)
   resolucion: '',      // número y fecha de la resolución. Ej: 'No. 123 de 2025'
   sede: 'Sede: Calle 24A # 17-03, esquina, segundo piso. Soledad, Atlántico',
@@ -466,7 +466,7 @@ const mostrar = (reg, msg, pago, nota) => {
   if (CONFIG.sheet) { try { fetch(CONFIG.sheet, {method:'POST', mode:'no-cors', headers:{'Content-Type':'text/plain'}, body: JSON.stringify(reg)}).catch(() => {}); } catch(e) {} }
   const log = store.get('fembisol-enviadas') || []; log.push({codigo: reg.codigo, tipo: reg.tipo, fecha: reg.fecha}); store.set('fembisol-enviadas', log);
 };
-const notaPago = url => url ? 'El pago es con Wompi: tarjeta débito o crédito, PSE, Nequi o botón Bancolombia. Envía el comprobante por WhatsApp con tu código.' : 'El pago en línea estará disponible pronto. Mientras tanto, paga en la sede del club o pide el enlace de pago por WhatsApp.';
+const notaPago = url => url ? 'El pago es con Wompi (tarjeta débito o crédito, PSE, Nequi o botón Bancolombia). Lo recibe INTEBIEN S.A.S., aliado de FEMBISOL. En Wompi escribe tu código de inscripción y luego envía el comprobante por WhatsApp.' : 'El pago en línea estará disponible pronto. Mientras tanto, paga en la sede del club o pide el enlace de pago por WhatsApp.';
 const ahora = () => new Date().toLocaleString('es-CO');
 
 $('fEq').addEventListener('submit', e => { e.preventDefault(); if (!check(e.target, $('eqErr'))) return;
