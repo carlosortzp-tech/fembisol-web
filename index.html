@@ -495,9 +495,11 @@ $('fEq').addEventListener('submit',function(e){e.preventDefault();if(!check(e.ta
   if(reg.buscaPatrocinio)msg+='\nBuscamos una empresa que nos patrocine.';
   mostrar(reg,msg,CONFIG.pagoEquipo,notaPago(CONFIG.pagoEquipo))})});
 $('fEs').addEventListener('submit',function(e){e.preventDefault();if(!check(e.target,$('esErr')))return;var c=categoria($('es_nac').value);
-  var reg={tipo:'escuela',codigo:codigo('S'),fecha:ahora(),deportista:$('es_nombre').value.trim(),nacimiento:$('es_nac').value,documento:$('es_doc').value.trim(),categoria:c?c.txt:'',barrio:$('es_barrio').value.trim(),colegio:$('es_col').value.trim(),eps:$('es_eps').value.trim(),acudiente:$('es_acu').value.trim(),cedula:$('es_cc').value.trim(),celular:$('es_tel').value.trim(),fotos:$('es_foto').checked?'Sí':'No',valor:CONFIG.mensualidad};
+  var reg={tipo:'escuela',codigo:codigo('S'),fecha:ahora(),deportista:$('es_nombre').value.trim(),nacimiento:$('es_nac').value,documento:$('es_doc').value.trim(),categoria:c?c.txt:'',barrio:$('es_barrio').value.trim(),colegio:$('es_col').value.trim(),eps:$('es_eps').value.trim(),acudiente:$('es_acu').value.trim(),cedula:$('es_cc').value.trim(),celular:$('es_tel').value.trim(),fotos:$('es_foto').checked?'Sí':'No',valor:CONFIG.mensualidad,autorizacionAceptada:true,autorizacionVersion:3,autorizaFotos:$('es_foto').checked};
+  var btnEs=e.target.querySelector('button[type=submit]');btnEs.disabled=true;
+  enviarApp(reg,function(err,d){btnEs.disabled=false;if(err){$('esErr').textContent=err;return}if(d&&d.codigo)reg.codigo=d.codigo;
   var msg='MATRÍCULA ESCUELAS DE FORMACIÓN FEMBISOL\nCódigo: '+reg.codigo+'\nDeportista: '+reg.deportista+'\nNacimiento: '+reg.nacimiento+'\n'+reg.categoria+'\nDocumento: '+reg.documento+'\nBarrio: '+reg.barrio+(reg.colegio?'\nColegio: '+reg.colegio:'')+(reg.eps?'\nEPS: '+reg.eps:'')+'\nAcudiente: '+reg.acudiente+', C.C. '+reg.cedula+'\nCelular: '+reg.celular+'\nAutoriza fotos: '+reg.fotos+'\nMensualidad: '+cop(reg.valor)+'\nBienestar para todos.';
-  mostrar(reg,msg,CONFIG.pagoEscuela,notaPago(CONFIG.pagoEscuela))});
+  mostrar(reg,msg,CONFIG.pagoEscuela,notaPago(CONFIG.pagoEscuela))})});
 /* ---- empresas: patrocinar un equipo ---- */
 var PAT={equipo:null,aut:null,lista:[],todos:false};
 var el=function(tag,cls,txt){var x=document.createElement(tag);if(cls)x.className=cls;if(txt!=null)x.textContent=txt;return x};
