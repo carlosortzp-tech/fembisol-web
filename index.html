@@ -93,7 +93,7 @@ body.reveal .glass{transition:opacity .9s ease .35s,transform 1.1s cubic-bezier(
 </style>
 <header class="nav">
   <a class="brand" href="#inicio" aria-label="FEMBISOL, inicio"><img src="img/logo-fembisol-blanco.svg" alt="Fembisol, Fundación Educativa Metropolitana de Bienestar Social" width="230" height="40"></a>
-  <nav class="links" aria-label="Secciones"><a href="#liga">Liga</a><a href="#copa">Copa</a><a href="#premios">Premios</a><a href="#pasos">Cómo inscribirse</a><a href="#escuelas">Escuelas</a><a href="#empresas">Empresas</a><a href="#ruta">Ruta</a><a href="#historia">Historia</a><a href="https://app.fembisol.com/resultados">Resultados en vivo</a><a class="entrar" href="#ingresar">Ingresar</a></nav>
+  <nav class="links" aria-label="Secciones"><a href="#video">Video</a><a href="#liga">Liga</a><a href="#copa">Copa</a><a href="#premios">Premios</a><a href="#pasos">Cómo inscribirse</a><a href="#escuelas">Escuelas</a><a href="#empresas">Empresas</a><a href="#ruta">Ruta</a><a href="#historia">Historia</a><a href="https://app.fembisol.com/resultados">Resultados en vivo</a><a class="entrar" href="#ingresar">Ingresar</a></nav>
   <a class="btn y" href="#inscripcion" data-go="equipo">Inscribir equipo</a>
 </header>
 
@@ -138,7 +138,7 @@ body.reveal .glass{transition:opacity .9s ease .35s,transform 1.1s cubic-bezier(
     <p>Cada barrio arma su equipo, paga una sola inscripción y juega la Liga y la Copa. Escuelas de formación de 5 a 20 años.</p>
     <div class="chips"><div class="chip hot"><b id="hInsc">$500.000</b>inscripción por equipo</div><div class="chip hot"><b id="hBolsa">$8.500.000</b>bolsa de premios</div><div class="chip hide-m hide-s"><b>Moto eléctrica</b>para el goleador</div><div class="chip hide-m hide-s"><b>Tablet 11"</b>valla menos vencida</div></div>
     <div class="cta"><a class="btn y" href="#inscripcion" data-go="equipo">Inscribir mi equipo</a><a class="btn o" href="#inscripcion" data-go="escuela">Matricular en las escuelas</a></div>
-    <p class="entrar-hero"><a href="https://app.fembisol.com/resultados">Resultados en vivo</a> · <a href="#ingresar">Ingresar a la aplicación</a></p>
+    <p class="entrar-hero"><a href="#video">▶ Ver el video 2027</a> · <a href="https://app.fembisol.com/resultados">Resultados en vivo</a> · <a href="#ingresar">Ingresar a la aplicación</a></p>
     <p class="scroll-hint">↓ Baje para entrar a la cancha</p>
   </div></div>
 </section>
@@ -277,9 +277,27 @@ footer{border-top:1px solid var(--line);padding:50px 0 40px;margin-top:60px;back
 #empresas details{margin-top:26px}
 .patfiltro{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:22px}.patfiltro input{font:16px var(--body);padding:11px 14px;border:1.5px solid var(--line);border-radius:999px;background:rgba(255,255,255,.06);color:var(--ink);min-height:46px;width:min(360px,100%)}
 .patmas{margin-top:16px}
+/* video promocional 2027 */
+.vidgrid{display:grid;grid-template-columns:minmax(0,400px) 1fr;gap:clamp(22px,4vw,56px);align-items:center;margin-top:26px}
+.vidbox{position:relative;width:min(100%,calc(74vh * 9 / 16));aspect-ratio:9/16;border-radius:22px;overflow:hidden;border:2px solid var(--g2);background:#04160b;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+.vidbox video{display:block;width:100%;height:100%;object-fit:contain;background:#04160b}
+.vidtxt .lead{margin-top:14px}
+.vidtxt .ctas{margin-top:20px}
+@media(max-width:800px){.vidgrid{grid-template-columns:1fr;justify-items:center}.vidbox{max-width:360px}.vidtxt{text-align:left;width:100%}}
 @media(max-width:800px){.two,.row,.cols,.portal{grid-template-columns:1fr}}
 </style>
 <section class="solid">
+  <div class="wrap band" id="video">
+    <p class="eyebrow">Video 2027</p><h2>Volvemos con toda</h2>
+    <div class="vidgrid">
+      <div class="vidbox"><video controls playsinline preload="metadata" poster="video/fembisol-2027.jpg" aria-label="Video promocional Copa y Liga FEMBISOL 2027"><source src="video/fembisol-2027.mp4" type="video/mp4">Su navegador no puede mostrar el video.</video></div>
+      <div class="vidtxt">
+        <p class="lead">Así empezó todo: la Liga llegó a Soledad, más de 70 líderes de barrio, 80 equipos inscritos, medallas, premios y campeones. Eso fue solo el comienzo.</p>
+        <p class="lead"><b style="color:var(--y)">En 2027 vamos por 100 equipos.</b> ¿Quién sube este año?</p>
+        <div class="ctas"><a class="btn y" href="#inscripcion" data-go="equipo">Inscribir mi equipo</a><a class="btn o" href="https://wa.me/573045800228" target="_blank" rel="noopener">WhatsApp 304 580 0228</a></div>
+      </div>
+    </div>
+  </div>
   <div class="wrap band" id="linea">
     <p class="eyebrow">Línea de tiempo</p><h2>Nuestra historia en las canchas de Soledad</h2>
     <div class="two"><ol class="tl" id="tl"></ol>
